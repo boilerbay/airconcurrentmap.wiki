@@ -1,7 +1,3 @@
-Copyright (C) 2014-2017 Roger L Deran, all rights reserved.
-
-# AirConcurrentMap
-
 Currently, the AirConcurrentMap fast Java ConcurrentNavigableMap is only available at [boilerbay](https://boilerbay.com) as a download zip.
 
 AirConcurrentMap is a fast, memory-efficient, multi-core implementation of the java.util.concurrent.ConcurrentNavigableMap interface which is compatible with Java 1.8 and later. This makes it a drop-in replacement for any other Map (with Comparable keys). The efficiency and performance measurements are documented graphically in [AirConcurrentMap Performance Testing.pdf](https://boilerbay.com/docs/AirConcurrentMap_Performance_Testing.pdf) There are performance tests in test/src/jmh which show similar results in a different way using the now-standard [Java Microbenchmark Harness](http://openjdk.java.net/projects/code-tools/jmh/). Also see [TwitterDemo.java](https://boilerbay.com/docs/TwitterDemo.java). It has high-performance extensions for scanning serially or in parallel.
@@ -154,7 +150,8 @@ AirConcurrentMap delays the dangerous OutOfMemoryError, due to its increased mem
 
 Testing compared the Java standard library Maps, a lock-free CTrie Map, and gnu trove THashMap. CTrie is apparently not licensed, and may be public domain, and is slower and less efficient. THashMap is not ordered, concurrent, internally threaded for scanning, or stall-free, does not return memory after remove(), and is less memory efficient. java.util.concurrent.ConcurrentHashMap can be very inefficient in some situations (see the code where it creates trees under each bucket) is not stall-free, and does not return all memory after remove, although like any hashmap, it is fast for get, put, and remove. 
 
-### Java Microbenchmarking Harness results
+---
+# Java Microbenchmarking Harness Performance Results
 
 The tests/jmh/maptest contains a JMH test for definitive performance comparisons. Here are the results:
 
@@ -165,7 +162,7 @@ Result "testSummingStream":
   CI (99.9%): [6.161, 6.229] (assumes normal distribution)
 
 
-\# Run complete. Total time: 01:58:59
+# Run complete. Total time: 01:58:59
 
 Benchmark                                                                     (mapClassName)  (mapSize)   Mode  Cnt         Score        Error  Units
 StreamsJMHAirConcurrentMapTest.testSummingStream     com.infinitydb.map.air.AirConcurrentMap          0  thrpt  200  47669627.157 â–’ 408068.881  ops/s
