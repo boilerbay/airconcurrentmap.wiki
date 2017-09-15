@@ -203,11 +203,17 @@ AirConcurrentMap is covered authoritatively by the license agreements in the fol
 
 Here are the basic, non-authoritative descriptions of the licenses:
 
+For version 3.2.1 and earlier:
+
   * Free binary for non-commercial use. The archive file containing this Commercial\_README.md and the airconcurrentmap.jar may be copied and distributed and used anywhere that it does not further a commercial enterprise.
 
   * Commercial license.
 Any use which furthers a commercial enterprise needs a commercial license. Email support at boilerbay.com for licensing. Commercial licensees receive the latest versions and improvements, including some features not in the free release, such as advanced performance, unreleased alpha or beta improvements and new types of Maps plus features suggested by or written by source contributors. This license offers time-limited email support and training plus unlimited first-come-first-served email support and training thereafter during the license period. 
 
+For version 3.2.2 and later:
+
+Further development and distribution has been moved to boilerbay.com, where you can get a trial version or purchase a deployment version directly. The new trial and deployment agreements have been checked into github. The deployment version covers both non-commercial and commercial uses. The price is now fixed, rather than negotiated on a per-license basis. We hope our many users will understand the changes as we become a more commercial enterprise and can supply more rapid development and better support. Non-commercial users are encouraged to reach out to us to continue receiving updates in special cases.
+ 
 [AirConcurrentMap](https://boilerbay.com/airmap) and [InfinityDB](https://boilerbay.com/infinitydb), which is a persistent multicore embedded database, are products of BoilerBay Inc. They are available separately. Both are US patent applied for. See [boilerbay.com](https://boilerbay.com). 
 
 For licensing, email support at boilerbay.com. Roger Deran is at rlderan2 at boilerbay.com. 
