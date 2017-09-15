@@ -210,7 +210,7 @@ Any use which furthers a commercial enterprise needs a commercial license. Email
 
 For version 3.2.2 and later:
 
-Further development and distribution has been moved to boilerbay.com, where you can get a trial version or purchase a deployment version directly. The new trial and deployment agreements have been checked into github. The deployment version covers both non-commercial and commercial uses. The price is now fixed, rather than negotiated on a per-license basis. We hope our many users will understand the changes as we become a more commercial enterprise and can supply more rapid development and better support. Non-commercial users are encouraged to reach out to us to continue receiving updates in special cases.
+Further development and distribution has been moved to boilerbay.com, where you can get a trial version or purchase a deployment version directly. The new trial and deployment agreements have been checked into github. The deployment version covers both non-commercial and commercial uses. The price is now fixed, rather than negotiated on a per-license basis. We hope our many users will understand the changes as we become a more commercial enterprise and can supply more rapid development and better support. The deployment agreement on the site is signed by the client and can be downloaded as a pdf in order to prove licensing legally. Non-commercial users are encouraged to reach out to us to continue receiving updates in special cases.
  
 [AirConcurrentMap](https://boilerbay.com/airmap) and [InfinityDB](https://boilerbay.com/infinitydb), which is a persistent multicore embedded database, are products of BoilerBay Inc. They are available separately. Both are US patent applied for. See [boilerbay.com](https://boilerbay.com). 
 
