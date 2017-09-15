@@ -197,9 +197,7 @@ StreamsJMHAirConcurrentMapTest.testSummingStream      java.util.concurrent.Concu
 
 # Licensing
 
-AirConcurrentMap is covered authoritatively by the license agreements in the following files in the root of the archive: AirConcurrentMap_Noncommercial_License_Agreement_v2.pdf and AirConcurrentMap_Commercial_License_Agreement_v2.pdf.
-
-## AirConcurrentMap has two licenses
+AirConcurrentMap is covered authoritatively by the license agreements in the following files in the root of the archive: AirConcurrentMap_Noncommercial_License_Agreement_v2.pdf, AirConcurrentMap_Commercial_License_Agreement_v2.pdf, AirConcurrentMap_Trial_License_Agreement_v3.pdf, and AirConcurrentMap_Deployment_License_Agreement_v3.pdf.
 
 Here are the basic, non-authoritative descriptions of the licenses:
 
